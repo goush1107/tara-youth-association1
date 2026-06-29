@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tara Youth Association | TYA</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero" id="home">
+    <div class="logo-bg"></div>
+    <nav class="navbar">
+      <div class="brand"><img src="assets/logo.png" alt="TYA Logo"><span>Tara Youth Association</span></div>
+      <button class="menu-btn" onclick="toggleMenu()">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#home">Home</a><a href="#about">About</a><a href="#members">Members</a><a href="#tournaments">Tournaments</a><a href="#notices">Notices</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a><a class="admin-link" href="admin.html">Admin</a>
+      </div>
+    </nav>
+
+    <div class="hero-content">
+      <img src="assets/logo.png" class="main-logo" alt="Tara Youth Association Logo" />
+      <p class="eyebrow">Unity • Service • Sports • Community</p>
+      <h1>Tara Youth Association</h1>
+      <p class="subtitle">A youth community of 200+ members working together for sports, social service, leadership and community development.</p>
+      <div class="hero-actions">
+        <a href="#members" class="btn primary">View Members</a>
+        <a href="https://wa.me/?text=Welcome%20to%20Tara%20Youth%20Association" class="btn secondary">Share on WhatsApp</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="stats">
+      <div><strong>200+</strong><span>Members</span></div><div><strong>4</strong><span>Batches</span></div><div><strong>10+</strong><span>Events</span></div><div><strong>2026</strong><span>Established</span></div>
+    </section>
+
+    <section id="about" class="section two-col">
+      <div><p class="label">About Us</p><h2>Empowering Youth. Strengthening Community.</h2><p>Tara Youth Association is a community-driven youth organization dedicated to empowering young people through sports, social service, cultural activities, education support and village development programs.</p></div>
+      <div class="card values"><h3>Our Values</h3><ul><li>Unity and teamwork</li><li>Service to community</li><li>Sportsmanship and discipline</li><li>Leadership and responsibility</li></ul></div>
+    </section>
+
+    <section id="members" class="section">
+      <div class="section-head"><div><p class="label">Batch Wise Members</p><h2>Members Directory</h2></div><input id="searchInput" oninput="renderMembers()" placeholder="Search member name..." /></div>
+      <div class="filters"><button onclick="setBatch('All')">All</button><button onclick="setBatch('Senior Batch')">Senior Batch</button><button onclick="setBatch('Brilliant Boys')">Brilliant Boys</button><button onclick="setBatch('KGN Youth')">KGN Youth</button><button onclick="setBatch('Mini Youth')">Mini Youth</button></div>
+      <div class="table-wrap"><table><thead><tr><th>S.No</th><th>Name</th><th>Batch</th><th>Role</th><th>Mobile</th></tr></thead><tbody id="memberTable"></tbody></table></div>
+    </section>
+
+    <section id="tournaments" class="section cards-section">
+      <p class="label">Sports</p><h2>Tournament Section</h2>
+      <div class="grid">
+        <div class="card sport"><h3>🏏 Cricket Tournament</h3><p>Fixtures, teams, match results and winners can be updated here.</p></div>
+        <div class="card sport"><h3>🏐 Volleyball Tournament</h3><p>Pool-wise teams, score updates, and finals details can be shown here.</p></div>
+        <div class="card sport"><h3>🏆 Awards</h3><p>Winners, runners, best player and man of the match details.</p></div>
+      </div>
+    </section>
+
+    <section id="notices" class="section">
+      <div class="section-head"><div><p class="label">Updates</p><h2>Latest Notices</h2></div></div>
+      <div id="noticeList" class="notice-list"></div>
+    </section>
+
+    <section id="donation" class="section two-col">
+      <div><p class="label">Support</p><h2>Donation & Sponsorship</h2><p>Members and well-wishers can support tournaments, trophies, food arrangements, T-shirts and community programs.</p></div>
+      <div class="card"><h3>Donation Contact</h3><p><b>Tara Youth Association</b></p><p>Near Tara Mosque</p><p>Contact organisers for payment details.</p></div>
+    </section>
+
+    <section id="gallery" class="section">
+      <p class="label">Memories</p><h2>Photo Gallery</h2>
+      <div class="gallery"><div>Sports Event</div><div>Community Service</div><div>Youth Meeting</div><div>Award Ceremony</div></div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <p class="label">Contact</p><h2>Get in Touch</h2>
+      <p><b>Association:</b> Tara Youth Association</p><p><b>Location:</b> Near Tara Mosque</p><p><b>Email:</b> tarayouthassociation@gmail.com</p>
+      <div class="map-placeholder">Google Map can be added here</div>
+    </section>
+  </main>
+
+  <footer>© 2026 Tara Youth Association. All Rights Reserved.</footer>
+  <script src="script.js"></script>
+</body>
+</html>
